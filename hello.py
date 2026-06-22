@@ -1,1 +1,2 @@
-print("Hello Git!")6
+print("Hello Git!")
+print("To jest druga linia.")
